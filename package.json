@@ -14,11 +14,12 @@
   "license": "MIT",
   "browserslist": "> 0.5%",
   "lif": {
-    "webapp": "./client/src/run-lif.js",
+    "webapp": "./client/index.html",
     "transform": {
       "./client/**/*.js": {"type": "jsx"}
     },
     "web_exports": {
+      "./app.js": "./client/src/run-lif.js?mjs",
       "./font/inconsolata/*": "npm:typeface-inconsolata/*",
       "./font/*": "./www/font/*",
       "./img/*": "./www/img/*",
