@@ -15,7 +15,6 @@
   "browserslist": "> 0.5%",
   "lif": {
     "webapp": "./client/src/run-lif.js",
-    "x webapp": "./client/index.html",
     "transform": {
       "./client/**/*.js": {"type": "jsx"}
     },
@@ -32,7 +31,6 @@
       "./www/font/inconsolata/*": "npm:typeface-inconsolata/*"
     },
     "dependencies": {
-      "@babel/plugin-transform-react-jsx": "^7.12.11",
       "@babel/polyfill": "^7.12.1",
       "@cycle/dom": "^22.8.0",
       "@cycle/history": "^7.4.0",
@@ -40,25 +38,18 @@
       "@cycle/http": "^15.4.0",
       "@cycle/rxjs-run": "^10.5.0",
       "@cycle/storage": "^5.1.2",
-      "babelify": "^10.0.0",
       "basic-l10n": "^2.0.0",
-      "browserify-package-json": "^1.0.1",
       "bs58check": "^2.1.2",
-      "bundle-collapser": "^1.4.0",
       "buffer": "^6.0.3",
       "debug": "^4.3.1",
-      "envify": "^4.1.0",
       "fmtbtc": "0.0.3",
       "in-browser-language": "^1.0.3",
-      "instascan": "github:shesek/instascan#packaged-lib",
-      "jquery": "^3.5.1",
       "path-to-regexp": "^6.2.0",
       "qrcode": "^1.4.4",
       "rxjs": "^6.6.3",
       "rxjs-compat": "^6.6.3",
       "snabbdom-pragma": "^2.8.0",
-      "superagent": "^6.1.0",
-      "uglifyify": "^5.0.2"
+      "superagent": "^6.1.0"
     },
     "patches": {
       "@cycle/run": {
